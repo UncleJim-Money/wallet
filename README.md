@@ -95,5 +95,3 @@ your-domain.com {
 #### iOS
 
 - `npm run build:ios`
-
-
